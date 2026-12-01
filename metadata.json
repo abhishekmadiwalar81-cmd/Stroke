@@ -1,0 +1,8 @@
+{
+  "name": "Sttroke Analysis and prediction",
+  "description": "Stroke analysis and prediction workbench uniting eleven data mining techniques across Shogun, Scikit-Learn, MLPY, Nieme, Dlib, Weka, Java Machine Learning, Torch 3/7, PyBrain, PyML, Orange, and Kernlab.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

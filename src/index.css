@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Fraunces", Georgia, Cambria, serif;
+  --font-sans: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --color-atlas-canvas: #F6F7F9;
+  --color-atlas-surface: #FFFFFF;
+  --color-atlas-panel: #EFF2F6;
+  --color-atlas-ink: #0F172A;
+  --color-atlas-muted: #475569;
+  --color-atlas-subtle: #64748B;
+  --color-atlas-hairline: #DDE3EC;
+  --color-arterial: #B9382C;
+  --color-arterial-soft: #FBF1F0;
+  --color-cobalt: #1E4E8C;
+  --color-cobalt-soft: #EEF4FB;
+  --color-clinical-teal: #0F6E6E;
+  --color-clinical-amber: #B46314;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: var(--color-atlas-canvas);
+    color: var(--color-atlas-ink);
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, h3 {
+    text-wrap: balance;
+  }
+
+  input[type="range"] {
+    accent-color: #1E4E8C;
+  }
+}
+
+.atlas-grid-bg {
+  background-image:
+    linear-gradient(to right, rgba(15, 23, 42, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(15, 23, 42, 0.04) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
